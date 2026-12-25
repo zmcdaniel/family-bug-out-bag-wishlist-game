@@ -244,6 +244,7 @@ function render(){
   $('fSave').textContent = mine ? 'Update my bag' : 'Submit my bag';
   $('submitLede').textContent = !open ? 'Submissions are closed. Head down to the bags.'
     : !db ? 'Sign in to Claude to submit here, or email your list to the host.'
+    : !canWrite ? 'You can look but not post yet: ask the host to give you Editor access, or email your list to the host.'
     : 'Post your list. You can come back and change it until voting starts.';
 
   // grid
